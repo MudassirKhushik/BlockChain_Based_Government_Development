@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "Blockchain-based government development project management system",
   "private": true,
+  "engines": { "node": ">=22" },
   "scripts": {
     "compile": "hardhat compile",
     "test": "hardhat test",

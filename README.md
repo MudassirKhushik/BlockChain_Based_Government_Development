@@ -58,7 +58,7 @@ flowchart LR
 
 ## Run it
 
-You need [Node.js 20+](https://nodejs.org). No wallet or test ETH is required for the local version.
+You need [Node.js 22+](https://nodejs.org). No wallet or test ETH is required for the local version.
 
 ```bash
 npm install

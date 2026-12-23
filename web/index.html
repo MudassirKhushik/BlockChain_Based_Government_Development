@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Public Projects Ledger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a href="#" class="brand">Public Projects Ledger</a>
+      <label for="account">Acting as</label>
+      <select id="account"></select>
+    </div>
+    <div class="wrap intro">
+      <h1>Where the development budget goes</h1>
+      <p>Every project, milestone and payment is recorded on the blockchain. Contractors are paid only after an auditor approves the work.</p>
+      <dl id="totals"></dl>
+    </div>
+  </header>
+  <main class="wrap" id="view"><p>Loading projects</p></main>
+  <footer class="wrap">Prototype with invented projects and test ETH. It is not a government service.</footer>
+  <div id="toast" role="status"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
